@@ -1,0 +1,18 @@
+# HighConcurrencyServer 项目依赖
+
+## C++ 标准
+- C++17 或更高版本
+
+## Boost 库 (1.70+)
+- boost-system
+- boost-thread
+- boost-asio
+
+## 其他
+- cmake 3.16+
+- gcc/g++ 7+ 或 clang 6+
+
+## 可选依赖
+- boost-test (用于单元测试)
+- boost-log (用于更高级的日志功能)
+

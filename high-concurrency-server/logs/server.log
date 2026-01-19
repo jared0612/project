@@ -1,0 +1,87 @@
+[2026-01-19 19:27:05.706][INFO ][TID:134669950101312][Logger.cpp:28,operator()] Logger initialized
+[2026-01-19 19:27:05.706][INFO ][TID:134669950101312][main.cpp:36,main] High-Concurrency Server starting...
+[2026-01-19 19:27:05.707][INFO ][TID:134669950101312][Config.cpp:218,loadConfig] Config loaded successfully from config/config.ini
+[2026-01-19 19:27:05.707][INFO ][TID:134669950101312][ThreadPool.cpp:18,ThreadPool] Creating ThreadPool with 4 threads
+[2026-01-19 19:27:05.708][INFO ][TID:134669950101312][ThreadPool.cpp:27,ThreadPool] ThreadPool created successfully
+[2026-01-19 19:27:05.708][INFO ][TID:134669950101312][Server.cpp:15,Server] Server created with address: 0.0.0.0, port: 8080, thread pool size: 4
+[2026-01-19 19:27:05.708][INFO ][TID:134669950101312][Server.cpp:30,start] Starting server...
+[2026-01-19 19:27:05.708][INFO ][TID:134669950101312][Server.cpp:36,start] Server started successfully on 0.0.0.0:8080
+[2026-01-19 19:27:05.709][INFO ][TID:134669950101312][main.cpp:71,main] Server is running on 0.0.0.0:8080
+[2026-01-19 19:27:05.709][INFO ][TID:134669950101312][main.cpp:72,main] Press Ctrl+C to stop the server
+[2026-01-19 19:27:05.709][INFO ][TID:134669950101312][main.cpp:81,main] Server shutdown completed
+[2026-01-19 19:27:05.709][INFO ][TID:134669950101312][Server.cpp:51,stop] Stopping server...
+[2026-01-19 19:27:05.709][INFO ][TID:134669950101312][ThreadPool.cpp:57,shutdown] Shutting down ThreadPool...
+[2026-01-19 19:27:05.709][INFO ][TID:134669950101312][ThreadPool.cpp:80,shutdown] ThreadPool shut down successfully
+[2026-01-19 19:27:05.709][INFO ][TID:134669950101312][Server.cpp:73,stop] Server stopped successfully
+[2026-01-19 19:27:05.709][INFO ][TID:134669950101312][Server.cpp:20,~Server] Server destroyed
+[2026-01-19 19:39:20.543][INFO ][TID:127111287920448][Logger.cpp:28,operator()] Logger initialized
+[2026-01-19 19:39:20.543][INFO ][TID:127111287920448][main.cpp:36,main] High-Concurrency Server starting...
+[2026-01-19 19:39:20.543][INFO ][TID:127111287920448][Config.cpp:218,loadConfig] Config loaded successfully from config/config.ini
+[2026-01-19 19:39:20.543][INFO ][TID:127111287920448][ThreadPool.cpp:18,ThreadPool] Creating ThreadPool with 4 threads
+[2026-01-19 19:39:20.544][INFO ][TID:127111287920448][ThreadPool.cpp:27,ThreadPool] ThreadPool created successfully
+[2026-01-19 19:39:20.544][INFO ][TID:127111287920448][Server.cpp:15,Server] Server created with address: 0.0.0.0, port: 8080, thread pool size: 4
+[2026-01-19 19:39:20.544][INFO ][TID:127111287920448][Server.cpp:30,start] Starting server...
+[2026-01-19 19:39:20.547][ERROR][TID:127111287920448][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:39:20.548][INFO ][TID:127111287920448][Server.cpp:38,start] Server started successfully on 0.0.0.0:8080
+[2026-01-19 19:39:20.549][INFO ][TID:127111287920448][main.cpp:71,main] Server is running on 0.0.0.0:8080
+[2026-01-19 19:39:20.549][INFO ][TID:127111287920448][main.cpp:72,main] Press Ctrl+C to stop the server
+[2026-01-19 19:39:27.111][INFO ][TID:127111247410752][Server.cpp:139,handleAccept] New connection accepted, total connections: 1
+[2026-01-19 19:39:27.111][ERROR][TID:127111247410752][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:39:27.362][INFO ][TID:127111159342656][Server.cpp:139,handleAccept] New connection accepted, total connections: 2
+[2026-01-19 19:39:27.362][ERROR][TID:127111159342656][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:39:28.983][INFO ][TID:127111150949952][Connection.cpp:100,handleRead] Connection closed by client
+[2026-01-19 19:39:28.983][INFO ][TID:127111159342656][Connection.cpp:100,handleRead] Connection closed by client
+[2026-01-19 19:39:28.983][INFO ][TID:127111150949952][Connection.cpp:21,~Connection] Connection closed
+[2026-01-19 19:39:28.983][INFO ][TID:127111159342656][Connection.cpp:21,~Connection] Connection closed
+[2026-01-19 19:39:34.992][INFO ][TID:127111167735360][Server.cpp:139,handleAccept] New connection accepted, total connections: 3
+[2026-01-19 19:39:34.992][ERROR][TID:127111167735360][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:39:34.994][INFO ][TID:127111150949952][Connection.cpp:100,handleRead] Connection closed by client
+[2026-01-19 19:39:34.994][INFO ][TID:127111150949952][Connection.cpp:21,~Connection] Connection closed
+[2026-01-19 19:39:41.315][INFO ][TID:127111167735360][Server.cpp:139,handleAccept] New connection accepted, total connections: 4
+[2026-01-19 19:39:41.315][ERROR][TID:127111167735360][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:39:41.316][INFO ][TID:127111247410752][Connection.cpp:100,handleRead] Connection closed by client
+[2026-01-19 19:39:41.316][INFO ][TID:127111247410752][Connection.cpp:21,~Connection] Connection closed
+[2026-01-19 19:39:52.329][INFO ][TID:127111159342656][Server.cpp:139,handleAccept] New connection accepted, total connections: 5
+[2026-01-19 19:39:52.329][ERROR][TID:127111159342656][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:39:52.329][INFO ][TID:127111167735360][Connection.cpp:100,handleRead] Connection closed by client
+[2026-01-19 19:39:52.330][INFO ][TID:127111167735360][Connection.cpp:21,~Connection] Connection closed
+[2026-01-19 19:40:06.631][INFO ][TID:127111247410752][Server.cpp:139,handleAccept] New connection accepted, total connections: 6
+[2026-01-19 19:40:06.631][ERROR][TID:127111247410752][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:40:06.632][INFO ][TID:127111150949952][Connection.cpp:100,handleRead] Connection closed by client
+[2026-01-19 19:40:06.632][INFO ][TID:127111150949952][Connection.cpp:21,~Connection] Connection closed
+[2026-01-19 19:43:37.534][INFO ][TID:127111159342656][Server.cpp:139,handleAccept] New connection accepted, total connections: 7
+[2026-01-19 19:43:37.535][ERROR][TID:127111159342656][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:43:37.802][INFO ][TID:127111167735360][Server.cpp:139,handleAccept] New connection accepted, total connections: 8
+[2026-01-19 19:43:37.802][ERROR][TID:127111167735360][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:43:39.344][INFO ][TID:127111159342656][Connection.cpp:100,handleRead] Connection closed by client
+[2026-01-19 19:43:39.344][INFO ][TID:127111247410752][Connection.cpp:100,handleRead] Connection closed by client
+[2026-01-19 19:43:39.344][INFO ][TID:127111159342656][Connection.cpp:21,~Connection] Connection closed
+[2026-01-19 19:43:39.344][INFO ][TID:127111247410752][Connection.cpp:21,~Connection] Connection closed
+[2026-01-19 19:44:12.483][INFO ][TID:127111150949952][Server.cpp:139,handleAccept] New connection accepted, total connections: 9
+[2026-01-19 19:44:12.483][ERROR][TID:127111150949952][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:44:12.484][INFO ][TID:127111159342656][Connection.cpp:100,handleRead] Connection closed by client
+[2026-01-19 19:44:12.484][INFO ][TID:127111159342656][Connection.cpp:21,~Connection] Connection closed
+[2026-01-19 19:44:20.888][INFO ][TID:127111167735360][Server.cpp:139,handleAccept] New connection accepted, total connections: 10
+[2026-01-19 19:44:20.889][ERROR][TID:127111167735360][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:44:20.889][INFO ][TID:127111247410752][Connection.cpp:100,handleRead] Connection closed by client
+[2026-01-19 19:44:20.889][INFO ][TID:127111247410752][Connection.cpp:21,~Connection] Connection closed
+[2026-01-19 19:44:23.669][INFO ][TID:127111150949952][Server.cpp:139,handleAccept] New connection accepted, total connections: 11
+[2026-01-19 19:44:23.670][ERROR][TID:127111150949952][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:44:23.670][INFO ][TID:127111247410752][Connection.cpp:100,handleRead] Connection closed by client
+[2026-01-19 19:44:23.670][INFO ][TID:127111247410752][Connection.cpp:21,~Connection] Connection closed
+[2026-01-19 19:45:07.327][INFO ][TID:127111167735360][Server.cpp:139,handleAccept] New connection accepted, total connections: 12
+[2026-01-19 19:45:07.327][ERROR][TID:127111167735360][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:45:07.327][INFO ][TID:127111159342656][Connection.cpp:100,handleRead] Connection closed by client
+[2026-01-19 19:45:07.328][INFO ][TID:127111159342656][Connection.cpp:21,~Connection] Connection closed
+[2026-01-19 19:45:09.930][INFO ][TID:127111150949952][Server.cpp:139,handleAccept] New connection accepted, total connections: 13
+[2026-01-19 19:45:09.931][ERROR][TID:127111150949952][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:45:09.931][INFO ][TID:127111247410752][Connection.cpp:100,handleRead] Connection closed by client
+[2026-01-19 19:45:09.931][INFO ][TID:127111247410752][Connection.cpp:21,~Connection] Connection closed
+[2026-01-19 19:45:12.943][INFO ][TID:127111167735360][Server.cpp:139,handleAccept] New connection accepted, total connections: 14
+[2026-01-19 19:45:12.944][ERROR][TID:127111167735360][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:45:12.944][INFO ][TID:127111247410752][Connection.cpp:100,handleRead] Connection closed by client
+[2026-01-19 19:45:12.944][INFO ][TID:127111247410752][Connection.cpp:21,~Connection] Connection closed
+[2026-01-19 19:45:18.609][INFO ][TID:127111159342656][Server.cpp:139,handleAccept] New connection accepted, total connections: 15
+[2026-01-19 19:45:18.609][ERROR][TID:127111159342656][Connection.cpp:13,Connection] Failed to get remote endpoint: remote_endpoint: Bad file descriptor
+[2026-01-19 19:45:18.609][INFO ][TID:127111247410752][Connection.cpp:100,handleRead] Connection closed by client
+[2026-01-19 19:45:18.610][INFO ][TID:127111247410752][Connection.cpp:21,~Connection] Connection closed
