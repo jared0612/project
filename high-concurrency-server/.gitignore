@@ -1,0 +1,66 @@
+# Build output directory
+build/
+
+# Executable files
+bin/
+
+# Log files
+logs/
+
+# CMake related files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+*.cmake
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+
+# Compiler-generated files
+*.o
+*.o.d
+*.so
+*.so.*
+*.a
+*.exe
+*.out
+*.gch
+*.pch
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# Configuration files that may contain sensitive information
+config/config.local.ini
+config/config.prod.ini
+
+# Dependency files (if using package managers)
+*.log
+*.bak
+*.tmp
+
+# Test output files
+test_results/
+coverage/
+
+# Documentation generated files
+docs/_build/
+doxygen_output/
+
+# CI/CD files (if any)
+.ci/
+.circleci/
+.github/
+.gitlab-ci.yml
+.travis.yml
